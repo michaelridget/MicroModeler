@@ -1,0 +1,16 @@
+# Build artifacts
+dist/
+
+# Runtime logs
+*.log
+
+# macOS clutter
+.DS_Store
+
+AGENTS.md
+
+# Dependency install cache
+node_modules/
+
+# Environment overrides
+.env
