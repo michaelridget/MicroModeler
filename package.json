@@ -1,0 +1,20 @@
+{
+  "name": "solosynth-explorer",
+  "version": "0.1.0",
+  "description": "A personal experiment that sketches random utility and web3 ideas through CLI and UI stubs.",
+  "main": "src/cli.js",
+  "scripts": {
+    "start": "node src/cli.js",
+    "web": "open website/index.html",
+    "lint": "echo 'lint placeholder'"
+  },
+  "keywords": [
+    "solo",
+    "generator",
+    "prototype",
+    "cli",
+    "web3"
+  ],
+  "author": "michaelridget",
+  "license": "MIT"
+}
